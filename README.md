@@ -33,4 +33,4 @@ Some more info of 5 of those songs:
 ## My Favorite Things (Image collage)
 These are just random things in my life I love, if you wanna know more about one of the image, ask why ask! 💖 💖 💖
 
-![Image collage of my favorite things](collage.jpeg)
+![Image collage of my favorite things](collage.png)
